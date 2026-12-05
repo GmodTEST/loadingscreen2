@@ -92,7 +92,9 @@ Config.staff = [
   { rank: "Moderatör", name: ".maviii" },
   { rank: "Moderatör", name: "ibowiee" },
   { rank: "Moderatör", name: "jayce" },
-  { rank: "Moderatör", name: "falsevia" }
+  { rank: "Moderatör", name: "falsevia" },
+  { rank: "Rehber", name: "serhatqd" },
+  { rank: "Rehber", name: ".m4verick." }
 ];
 
 /**
